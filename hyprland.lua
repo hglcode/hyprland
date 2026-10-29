@@ -27,7 +27,7 @@ hl.monitor({
 ---------------------
 
 local terminal = "alacritty"
-local explorer = "pcmanfm-qt"
+local explorer = "dolphin" -- pcmanfm-qt
 local launcher = "hyprlauncher"
 
 -------------------
@@ -41,6 +41,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("systemctl --user restart app-org.fcitx.Fcitx5@autostart.service")
     hl.exec_cmd("systemctl --user restart hyprpolkitagent.service")
     hl.exec_cmd("systemctl --user restart hypridle.service")
+    hl.exec_cmd("systemctl --user restart pomodoro.service")
 end)
 
 -------------------------------
@@ -120,7 +121,7 @@ hl.config({
     },
 
     scrolling = {
-        column_width = 5.0,
+        column_width = 1.0,
     },
 })
 
