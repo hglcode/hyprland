@@ -27,7 +27,7 @@ hl.monitor({
 ---------------------
 
 local terminal = "alacritty"
-local explorer = "dolphin" -- pcmanfm-qt
+local explorer = "pcmanfm-qt" -- pcmanfm-qt dolphin
 local launcher = "hyprlauncher"
 
 -------------------
@@ -38,6 +38,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd(os.getenv("HOME") .. "/.config/hypr/scripts/backlight.sh on")
     hl.exec_cmd("hyprctl setcursor macOS-White 19")
     hl.exec_cmd("hyprpm reload -n")
+    hl.exec_cmd("hyprpaper")
     hl.exec_cmd("systemctl --user restart app-org.fcitx.Fcitx5@autostart.service")
     hl.exec_cmd("systemctl --user restart hyprpolkitagent.service")
     hl.exec_cmd("systemctl --user restart hypridle.service")
